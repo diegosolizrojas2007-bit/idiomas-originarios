@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende Aymara con ejercicios interactivos. Alfabeto, vocabulario, frases útiles y práctica del idioma del altiplano boliviano.">
+    <meta name="keywords" content="Aymara, aprender aymara, idioma aymara, Bolivia, altiplano">
+    <title>Aprende Aymara - Plataforma Educativa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="leccion.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Aprende Aymara</h1>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">← Volver al Inicio</a></li>
+                <li><a href="#" data-nav-seccion="alfabeto">Alfabeto</a></li>
+                <li><a href="#" data-nav-seccion="vocabulario">Vocabulario</a></li>
+                <li><a href="#" data-nav-seccion="frases">Frases</a></li>
+                <li><a href="#" data-nav-seccion="practica">Práctica</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero de Aymara -->
+    <section class="hero-leccion">
+        <div class="container">
+            <h1 class="hero-title">Aymara Yatiqaña</h1>
+            <p class="hero-subtitle">Aprende el idioma Aymara</p>
+            <p class="hero-description">
+                El Aymara es una lengua ancestral del altiplano boliviano.
+                Elige una sección para comenzar tu aprendizaje.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menú de Secciones -->
+    <section class="menu-secciones">
+        <div class="container">
+            <h2 class="section-title">Elige una Lección</h2>
+            <div class="secciones-grid">
+                <div class="seccion-card" data-seccion="alfabeto">
+                    <div class="seccion-icon">📝</div>
+                    <h3>Alfabeto</h3>
+                    <p>Aprende las letras y pronunciación del Aymara</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="vocabulario">
+                    <div class="seccion-icon">📚</div>
+                    <h3>Vocabulario</h3>
+                    <p>Palabras esenciales en diferentes categorías</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="frases">
+                    <div class="seccion-icon">💬</div>
+                    <h3>Frases Útiles</h3>
+                    <p>Expresiones comunes para conversación</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="practica">
+                    <div class="seccion-icon">✏️</div>
+                    <h3>Práctica</h3>
+                    <p>Ejercicios para probar tus conocimientos</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lección: Alfabeto y Pronunciación -->
+    <section id="alfabeto" class="leccion-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Alfabeto y Pronunciación</h2>
+            <p class="intro-text">
+                El Aymara utiliza el alfabeto latino adaptado. Aquí están algunas letras importantes:
+            </p>
+            
+            <div class="alfabeto-grid">
+                <div class="letra-card">
+                    <div class="letra">A</div>
+                    <p class="pronunciacion">Como en "casa"</p>
+                    <p class="ejemplo">Aka = Aquí</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Ch</div>
+                    <p class="pronunciacion">Como en "chico"</p>
+                    <p class="ejemplo">Chama = Fuerza</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Chh</div>
+                    <p class="pronunciacion">Ch aspirada</p>
+                    <p class="ejemplo">Chhaqa = Ceniza</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">K</div>
+                    <p class="pronunciacion">Como "c" fuerte</p>
+                    <p class="ejemplo">Kuna = ¿Qué?</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Q</div>
+                    <p class="pronunciacion">Sonido gutural</p>
+                    <p class="ejemplo">Qala = Piedra</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">X</div>
+                    <p class="pronunciacion">Como "j" suave</p>
+                    <p class="ejemplo">Xata = Padre</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Ph</div>
+                    <p class="pronunciacion">P aspirada</p>
+                    <p class="ejemplo">Phaxsi = Luna</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Th</div>
+                    <p class="pronunciacion">T aspirada</p>
+                    <p class="ejemplo">Thaya = Viento</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">J</div>
+                    <p class="pronunciacion">Fricativa glotal</p>
+                    <p class="ejemplo">Jilata = Hermano mayor</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">U</div>
+                    <p class="pronunciacion">Vocal cerrada</p>
+                    <p class="ejemplo">Uma = Agua</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">T</div>
+                    <p class="pronunciacion">Oclusiva sorda</p>
+                    <p class="ejemplo">Tayka = Madre</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Qh</div>
+                    <p class="pronunciacion">Q aspirada</p>
+                    <p class="ejemplo">Qullu = Montaña</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vocabulario Básico -->
+    <section id="vocabulario" class="vocabulario-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Vocabulario Básico</h2>
+            
+            <div class="categoria-tabs">
+                <button class="tab-btn active" data-categoria="saludos">Saludos</button>
+                <button class="tab-btn" data-categoria="familia">Familia</button>
+                <button class="tab-btn" data-categoria="numeros">Números</button>
+                <button class="tab-btn" data-categoria="naturaleza">Naturaleza</button>
+            </div>
+
+            <!-- Saludos -->
+            <div class="vocabulario-content active" id="saludos">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kamisaraki</div>
+                        <div class="vocab-espanol">Buenos días</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kamisaki</div>
+                        <div class="vocab-espanol">¿Cómo estás?</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Waliki</div>
+                        <div class="vocab-espanol">Bien</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Yuspagara</div>
+                        <div class="vocab-espanol">Gracias</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Janiwa kuna</div>
+                        <div class="vocab-espanol">De nada</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Jakisiñkama</div>
+                        <div class="vocab-espanol">Hasta luego</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Familia -->
+            <div class="vocabulario-content" id="familia">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Awkisa</div>
+                        <div class="vocab-espanol">Padre</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Tayka</div>
+                        <div class="vocab-espanol">Madre</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Jilata</div>
+                        <div class="vocab-espanol">Hermano mayor</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kullaka</div>
+                        <div class="vocab-espanol">Hermana mayor</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Awicha</div>
+                        <div class="vocab-espanol">Abuela</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Achachi</div>
+                        <div class="vocab-espanol">Abuelo</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Números -->
+            <div class="vocabulario-content" id="numeros">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Maya</div>
+                        <div class="vocab-espanol">Uno (1)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Paya</div>
+                        <div class="vocab-espanol">Dos (2)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kimsa</div>
+                        <div class="vocab-espanol">Tres (3)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Pusi</div>
+                        <div class="vocab-espanol">Cuatro (4)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Phisqa</div>
+                        <div class="vocab-espanol">Cinco (5)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Suxta</div>
+                        <div class="vocab-espanol">Seis (6)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Paqallqu</div>
+                        <div class="vocab-espanol">Siete (7)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kimsaqallqu</div>
+                        <div class="vocab-espanol">Ocho (8)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Llätunka</div>
+                        <div class="vocab-espanol">Nueve (9)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Tunka</div>
+                        <div class="vocab-espanol">Diez (10)</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Naturaleza -->
+            <div class="vocabulario-content" id="naturaleza">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Inti</div>
+                        <div class="vocab-espanol">Sol</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Phaxsi</div>
+                        <div class="vocab-espanol">Luna</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Aka pacha</div>
+                        <div class="vocab-espanol">Tierra/Mundo</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Qullu</div>
+                        <div class="vocab-espanol">Montaña</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Uma</div>
+                        <div class="vocab-espanol">Agua</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Thaya</div>
+                        <div class="vocab-espanol">Viento</div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frases Útiles -->
+    <section id="frases" class="frases-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Frases Útiles</h2>
+            
+            <div class="frases-list">
+                <div class="frase-card">
+                    <div class="frase-quechua">Kunjamasa sutimata?</div>
+                    <div class="frase-espanol">¿Cómo te llamas?</div>
+                    <div class="frase-info">Literal: "¿Cómo es tu nombre?"</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Nayax...sutinipxta</div>
+                    <div class="frase-espanol">Mi nombre es...</div>
+                    <div class="frase-info">Usa esta frase para presentarte</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Kawkhitsa jutxta?</div>
+                    <div class="frase-espanol">¿De dónde eres?</div>
+                    <div class="frase-info">Para preguntar el origen de alguien</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Nayax...marka jutxta</div>
+                    <div class="frase-espanol">Soy de...</div>
+                    <div class="frase-info">Respuesta sobre tu origen</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Yanaptʼam, suma</div>
+                    <div class="frase-espanol">Ayúdame, por favor</div>
+                    <div class="frase-info">Frase útil para pedir ayuda</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Janiw yatktʼti</div>
+                    <div class="frase-espanol">No sé</div>
+                    <div class="frase-info">Para expresar desconocimiento</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Práctica -->
+    <section id="practica" class="practica-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            
+            <!-- Menú de Niveles de Práctica -->
+            <div class="menu-niveles" id="menuNiveles">
+                <h2 class="section-title">Niveles de Práctica</h2>
+                <p class="section-subtitle">Selecciona un nivel para comenzar a practicar</p>
+                
+                <div class="niveles-grid">
+                    <div class="nivel-card" data-nivel="1">
+                        <div class="nivel-numero">Nivel 1</div>
+                        <h3>Saludos Básicos</h3>
+                        <p>Aprende expresiones de cortesía y saludos cotidianos</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="2">
+                        <div class="nivel-numero">Nivel 2</div>
+                        <h3>Familia</h3>
+                        <p>Vocabulario sobre miembros de la familia</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="3">
+                        <div class="nivel-numero">Nivel 3</div>
+                        <h3>Números</h3>
+                        <p>Aprende a contar del 1 al 10 en Aymara</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="4">
+                        <div class="nivel-numero">Nivel 4</div>
+                        <h3>Naturaleza</h3>
+                        <p>Palabras relacionadas con el mundo natural</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="5">
+                        <div class="nivel-numero">Nivel 5</div>
+                        <h3>Frases Útiles</h3>
+                        <p>Expresiones comunes para conversación diaria</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="6">
+                        <div class="nivel-numero">Nivel 6</div>
+                        <h3>Vocabulario Mixto</h3>
+                        <p>Combina todo lo aprendido hasta ahora</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="7">
+                        <div class="nivel-numero">Nivel 7</div>
+                        <h3>Traducción Avanzada</h3>
+                        <p>Desafío final con frases completas</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contenedor de Ejercicios -->
+            <div class="contenedor-ejercicios" id="contenedorEjercicios" style="display: none;">
+                <!-- Barra de Progreso Superior -->
+                <div class="progreso-superior">
+                    <div class="nivel-actual-header">
+                        <span class="nivel-badge" id="nivelBadge">Nivel 1</span>
+                        <span class="nivel-titulo" id="nivelTitulo">Saludos Básicos</span>
+                    </div>
+                    <div class="progreso-bar-mini">
+                        <div class="progreso-fill-mini" id="progresoFillMini"></div>
+                    </div>
+                    <p class="progreso-texto-mini">
+                        Pregunta <span id="preguntaActual">1</span> de <span id="totalPreguntas">5</span>
+                    </p>
+                </div>
+
+            <!-- NIVEL 1: SALUDOS BÁSICOS -->
+            <div class="ejercicio-duolingo active" data-ejercicio="1" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Buenos días" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Kamisaraki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kamisaki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Jakisiñkama</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yuspagara</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="2" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Qué significa "Yuspagara"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Hola</button>
+                    <button class="opcion-duolingo" data-correcta="false">Adiós</button>
+                    <button class="opcion-duolingo" data-correcta="true">Gracias</button>
+                    <button class="opcion-duolingo" data-correcta="false">Por favor</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="3" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo se dice "¿Cómo estás?" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Kamisaraki</button>
+                    <button class="opcion-duolingo" data-correcta="true">Kamisaki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Jakisiñkama</button>
+                    <button class="opcion-duolingo" data-correcta="false">Janiw yatktʼti</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="4" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Qué significa "Jakisiñkama"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Buenos días</button>
+                    <button class="opcion-duolingo" data-correcta="true">Hasta luego</button>
+                    <button class="opcion-duolingo" data-correcta="false">Bien</button>
+                    <button class="opcion-duolingo" data-correcta="false">De nada</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="5" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Bien" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Yuspagara</button>
+                    <button class="opcion-duolingo" data-correcta="true">Waliki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kamisaki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Janiwa kuna</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 2: FAMILIA -->
+            <div class="ejercicio-duolingo" data-ejercicio="6" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Madre" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Awkisa</button>
+                    <button class="opcion-duolingo" data-correcta="true">Tayka</button>
+                    <button class="opcion-duolingo" data-correcta="false">Jilata</button>
+                    <button class="opcion-duolingo" data-correcta="false">Awicha</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="7" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Qué significa "Awkisa"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Padre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Madre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Hermano</button>
+                    <button class="opcion-duolingo" data-correcta="false">Abuelo</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="8" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Hermano mayor" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Achachi</button>
+                    <button class="opcion-duolingo" data-correcta="true">Jilata</button>
+                    <button class="opcion-duolingo" data-correcta="false">Awkisa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tayka</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="9" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Qué significa "Awicha"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Hermana</button>
+                    <button class="opcion-duolingo" data-correcta="false">Madre</button>
+                    <button class="opcion-duolingo" data-correcta="true">Abuela</button>
+                    <button class="opcion-duolingo" data-correcta="false">Padre</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="10" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Abuelo" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Awicha</button>
+                    <button class="opcion-duolingo" data-correcta="false">Awkisa</button>
+                    <button class="opcion-duolingo" data-correcta="true">Achachi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kullaka</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 3: NÚMEROS -->
+            <div class="ejercicio-duolingo" data-ejercicio="11" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Maya"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Uno (1)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Dos (2)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cuatro (4)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="12" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Tres" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Paya</button>
+                    <button class="opcion-duolingo" data-correcta="true">Kimsa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Pusi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Phisqa</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="13" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Phisqa"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cuatro (4)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Cinco (5)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Seis (6)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="14" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Diez" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Phisqa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Llätunka</button>
+                    <button class="opcion-duolingo" data-correcta="true">Tunka</button>
+                    <button class="opcion-duolingo" data-correcta="false">Suxta</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="15" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Pusi"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Dos (2)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Cuatro (4)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cinco (5)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 4: NATURALEZA -->
+            <div class="ejercicio-duolingo" data-ejercicio="16" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Sol" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Inti</button>
+                    <button class="opcion-duolingo" data-correcta="false">Phaxsi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Aka pacha</button>
+                    <button class="opcion-duolingo" data-correcta="false">Thaya</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="17" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Qué significa "Phaxsi"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Sol</button>
+                    <button class="opcion-duolingo" data-correcta="true">Luna</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tierra</button>
+                    <button class="opcion-duolingo" data-correcta="false">Agua</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="18" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Agua" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Aka pacha</button>
+                    <button class="opcion-duolingo" data-correcta="true">Uma</button>
+                    <button class="opcion-duolingo" data-correcta="false">Thaya</button>
+                    <button class="opcion-duolingo" data-correcta="false">Qullu</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="19" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Qué significa "Thaya"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tierra</button>
+                    <button class="opcion-duolingo" data-correcta="false">Montaña</button>
+                    <button class="opcion-duolingo" data-correcta="true">Viento</button>
+                    <button class="opcion-duolingo" data-correcta="false">Agua</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="20" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Montaña" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Aka pacha</button>
+                    <button class="opcion-duolingo" data-correcta="true">Qullu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Thaya</button>
+                    <button class="opcion-duolingo" data-correcta="false">Uma</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 5: FRASES ÚTILES -->
+            <div class="ejercicio-duolingo" data-ejercicio="21" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo se dice "¿Cómo te llamas?" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Kunjamasa sutimata?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kawkhitsa jutxta?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kamisaki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Janiw yatktʼti</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="22" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Qué significa "Kawkhitsa jutxta?"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">¿Cómo estás?</button>
+                    <button class="opcion-duolingo" data-correcta="true">¿De dónde eres?</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Cómo te llamas?</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Qué haces?</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="23" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo se dice "No sé" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Yuspagara</button>
+                    <button class="opcion-duolingo" data-correcta="true">Janiw yatktʼti</button>
+                    <button class="opcion-duolingo" data-correcta="false">Janiwa kuna</button>
+                    <button class="opcion-duolingo" data-correcta="false">Waliki</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="24" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Qué significa "Yanaptʼam, suma"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">De nada</button>
+                    <button class="opcion-duolingo" data-correcta="false">Bien</button>
+                    <button class="opcion-duolingo" data-correcta="true">Ayúdame, por favor</button>
+                    <button class="opcion-duolingo" data-correcta="false">No sé</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="25" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Mi nombre es..." en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Nayax...marka jutxta</button>
+                    <button class="opcion-duolingo" data-correcta="true">Nayax...sutinipxta</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kunjamasa sutimata?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kawkhitsa jutxta?</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 6: VOCABULARIO MIXTO -->
+            <div class="ejercicio-duolingo" data-ejercicio="26" data-nivel="6">
+                <h2 class="pregunta-titulo">Combina: ¿Qué significa "Tayka"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Madre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Hermana</button>
+                    <button class="opcion-duolingo" data-correcta="false">Agua</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tres</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="27" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Qué palabra NO es un número?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Paya</button>
+                    <button class="opcion-duolingo" data-correcta="false">Phisqa</button>
+                    <button class="opcion-duolingo" data-correcta="true">Phaxsi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tunka</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="28" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Cuál es un elemento de la naturaleza?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Awkisa</button>
+                    <button class="opcion-duolingo" data-correcta="true">Inti</button>
+                    <button class="opcion-duolingo" data-correcta="false">Maya</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yuspagara</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="29" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Qué palabra es un saludo?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Achachi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kimsa</button>
+                    <button class="opcion-duolingo" data-correcta="true">Kamisaraki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Aka pacha</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="30" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Cuál NO es un miembro de la familia?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Awicha</button>
+                    <button class="opcion-duolingo" data-correcta="true">Thaya</button>
+                    <button class="opcion-duolingo" data-correcta="false">Jilata</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tayka</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 7: TRADUCCIÓN AVANZADA -->
+            <div class="ejercicio-duolingo" data-ejercicio="31" data-nivel="7">
+                <h2 class="pregunta-titulo">Traduce al español: "Nayax María sutinipxta"</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Mi nombre es María</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ella se llama María</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Te llamas María?</button>
+                    <button class="opcion-duolingo" data-correcta="false">María es mi madre</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="32" data-nivel="7">
+                <h2 class="pregunta-titulo">Traduce al español: "Tayka ukhamaraki awkisa"</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mi hermano y mi hermana</button>
+                    <button class="opcion-duolingo" data-correcta="true">Madre y padre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mi abuela y mi abuelo</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mis padres están bien</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="33" data-nivel="7">
+                <h2 class="pregunta-titulo">¿Cómo se dice "El sol y la luna" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Aka pacha ukhamaraki thaya</button>
+                    <button class="opcion-duolingo" data-correcta="true">Inti ukhamaraki phaxsi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Uma ukhamaraki qullu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Thaya ukhamaraki inti</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="34" data-nivel="7">
+                <h2 class="pregunta-titulo">Traduce al español: "Maya tayka ukhamaraki paya wawa"</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Una madre y dos niños</button>
+                    <button class="opcion-duolingo" data-correcta="false">Un padre y dos hijos</button>
+                    <button class="opcion-duolingo" data-correcta="false">Dos madres y un niño</button>
+                    <button class="opcion-duolingo" data-correcta="false">Una niña y dos madres</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <div class="ejercicio-duolingo" data-ejercicio="35" data-nivel="7">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Gracias, hasta luego" en Aymara?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Kamisaraki, waliki</button>
+                    <button class="opcion-duolingo" data-correcta="true">Yuspagara, jakisiñkama</button>
+                    <button class="opcion-duolingo" data-correcta="false">Janiwa kuna, janiw yatktʼti</button>
+                    <button class="opcion-duolingo" data-correcta="false">Waliki, yuspagara</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+                <!-- Botón de Navegación -->
+                <div class="navegacion-ejercicios">
+                    <button class="btn-siguiente" id="btnSiguiente" style="display: none;">
+                        Siguiente →
+                    </button>
+                </div>
+
+                <!-- Pantalla Final del Nivel -->
+                <div class="pantalla-final" id="pantallaFinal" style="display: none;">
+                    <div class="resultado-final">
+                        <h2>¡Nivel Completado! 🎉</h2>
+                        <div class="estadisticas">
+                            <div class="stat-item">
+                                <div class="stat-numero" id="statCorrectas">0</div>
+                                <div class="stat-label">Correctas</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-numero" id="statTotal">5</div>
+                                <div class="stat-label">Total</div>
+                            </div>
+                        </div>
+                        <p class="mensaje-final">¡Yuspagara! (¡Gracias por aprender Aymara!)</p>
+                        <div class="botones-final">
+                            <button class="btn-siguiente-nivel" id="btnSiguienteNivel" style="display: none;">Siguiente Nivel →</button>
+                            <button class="btn-reiniciar" id="btnReiniciar">Reintentar Nivel</button>
+                            <button class="btn-volver-niveles" id="btnVolverNiveles">Ver Todos los Niveles</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Plataforma Educativa de Idiomas Originarios de Bolivia</p>
+            <p>Aymara Yatiqaña - Aprende Aymara</p>
+        </div>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <button class="scroll-to-top" id="scrollToTop" title="Volver arriba">↑</button>
+
+    <script src="script.js"></script>
+    <script src="leccion-quechua.js"></script>
+</body>
+</html>
+

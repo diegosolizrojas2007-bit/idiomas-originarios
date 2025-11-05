@@ -1,0 +1,13 @@
+# Archivos grandes o innecesarios
+BTH.rar
+*.zip
+*.tar
+*.tar.gz
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+

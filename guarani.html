@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende Guaraní con ejercicios interactivos. Alfabeto, vocabulario, frases útiles del idioma de las tierras bajas de Bolivia.">
+    <meta name="keywords" content="Guaraní, aprender guaraní, idioma guaraní, Bolivia, tierras bajas">
+    <title>Aprende Guaraní - Plataforma Educativa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="leccion.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Aprende Guaraní</h1>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">← Volver al Inicio</a></li>
+                <li><a href="#" data-nav-seccion="alfabeto">Alfabeto</a></li>
+                <li><a href="#" data-nav-seccion="vocabulario">Vocabulario</a></li>
+                <li><a href="#" data-nav-seccion="frases">Frases</a></li>
+                <li><a href="#" data-nav-seccion="practica">Práctica</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero de Guaraní -->
+    <section class="hero-leccion">
+        <div class="container">
+            <h1 class="hero-title">Ñe'ẽ Guaraní</h1>
+            <p class="hero-subtitle">Aprende el idioma Guaraní</p>
+            <p class="hero-description">
+                El Guaraní es un idioma de las tierras bajas de Bolivia y Sudamérica.
+                Elige una sección para comenzar tu aprendizaje.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menú de Secciones -->
+    <section class="menu-secciones">
+        <div class="container">
+            <h2 class="section-title">Elige una Lección</h2>
+            <div class="secciones-grid">
+                <div class="seccion-card" data-seccion="alfabeto">
+                    <div class="seccion-icon">📝</div>
+                    <h3>Alfabeto</h3>
+                    <p>Aprende las letras y pronunciación del Guaraní</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="vocabulario">
+                    <div class="seccion-icon">📚</div>
+                    <h3>Vocabulario</h3>
+                    <p>Palabras esenciales en diferentes categorías</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="frases">
+                    <div class="seccion-icon">💬</div>
+                    <h3>Frases Útiles</h3>
+                    <p>Expresiones comunes para conversación</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="practica">
+                    <div class="seccion-icon">✏️</div>
+                    <h3>Práctica</h3>
+                    <p>Ejercicios para probar tus conocimientos</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lección: Alfabeto y Pronunciación -->
+    <section id="alfabeto" class="leccion-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Alfabeto y Pronunciación</h2>
+            <p class="intro-text">
+                El Guaraní tiene características únicas de pronunciación. Aquí están algunas letras importantes:
+            </p>
+            
+            <div class="alfabeto-grid">
+                <div class="letra-card">
+                    <div class="letra">A</div>
+                    <p class="pronunciacion">Como en "casa"</p>
+                    <p class="ejemplo">Ava = Hombre</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Ã</div>
+                    <p class="pronunciacion">A nasalizada</p>
+                    <p class="ejemplo">Ñandé = Nosotros</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">G</div>
+                    <p class="pronunciacion">Como "g" suave</p>
+                    <p class="ejemplo">Guata = Caminar</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">H</div>
+                    <p class="pronunciacion">Como "j" aspirada</p>
+                    <p class="ejemplo">Ha'e = Él/Ella</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Ñ</div>
+                    <p class="pronunciacion">Como en "niño"</p>
+                    <p class="ejemplo">Ñe'ẽ = Palabra</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Y</div>
+                    <p class="pronunciacion">Como "i" gutural</p>
+                    <p class="ejemplo">Y = Agua</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">K</div>
+                    <p class="pronunciacion">Oclusiva sorda</p>
+                    <p class="ejemplo">Kuarahy = Sol</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">J</div>
+                    <p class="pronunciacion">Fricativa glotal</p>
+                    <p class="ejemplo">Jasy = Luna</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">V</div>
+                    <p class="pronunciacion">Aproximante labiodental</p>
+                    <p class="ejemplo">Yvytu = Viento</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">R</div>
+                    <p class="pronunciacion">Vibrante simple</p>
+                    <p class="ejemplo">Réra = Nombre</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">P</div>
+                    <p class="pronunciacion">Oclusiva sorda</p>
+                    <p class="ejemplo">Pa = Diez</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">T</div>
+                    <p class="pronunciacion">Oclusiva sorda</p>
+                    <p class="ejemplo">Túva = Padre</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vocabulario Básico -->
+    <section id="vocabulario" class="vocabulario-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Vocabulario Básico</h2>
+            
+            <div class="categoria-tabs">
+                <button class="tab-btn active" data-categoria="saludos">Saludos</button>
+                <button class="tab-btn" data-categoria="familia">Familia</button>
+                <button class="tab-btn" data-categoria="numeros">Números</button>
+                <button class="tab-btn" data-categoria="naturaleza">Naturaleza</button>
+            </div>
+
+            <!-- Saludos -->
+            <div class="vocabulario-content active" id="saludos">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Mba'éichapa</div>
+                        <div class="vocab-espanol">Buenos días / Hola</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Mba'éichapa reiko</div>
+                        <div class="vocab-espanol">¿Cómo estás?</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Iporãiterei</div>
+                        <div class="vocab-espanol">Muy bien</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Aguyje</div>
+                        <div class="vocab-espanol">Gracias</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Ndéve kuaái</div>
+                        <div class="vocab-espanol">De nada</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Jahecha jey</div>
+                        <div class="vocab-espanol">Hasta luego</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Familia -->
+            <div class="vocabulario-content" id="familia">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Túva</div>
+                        <div class="vocab-espanol">Padre</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Sy</div>
+                        <div class="vocab-espanol">Madre</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kyvy'y</div>
+                        <div class="vocab-espanol">Hermano</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kypy'y</div>
+                        <div class="vocab-espanol">Hermana</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Jarýi</div>
+                        <div class="vocab-espanol">Abuela</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Tamõi</div>
+                        <div class="vocab-espanol">Abuelo</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Números -->
+            <div class="vocabulario-content" id="numeros">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Peteĩ</div>
+                        <div class="vocab-espanol">Uno (1)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Mokõi</div>
+                        <div class="vocab-espanol">Dos (2)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Mbohapy</div>
+                        <div class="vocab-espanol">Tres (3)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Irundy</div>
+                        <div class="vocab-espanol">Cuatro (4)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Po</div>
+                        <div class="vocab-espanol">Cinco (5)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Poteĩ</div>
+                        <div class="vocab-espanol">Seis (6)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Pokõi</div>
+                        <div class="vocab-espanol">Siete (7)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Pohapy</div>
+                        <div class="vocab-espanol">Ocho (8)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Porundy</div>
+                        <div class="vocab-espanol">Nueve (9)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Pa</div>
+                        <div class="vocab-espanol">Diez (10)</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Naturaleza -->
+            <div class="vocabulario-content" id="naturaleza">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kuarahy</div>
+                        <div class="vocab-espanol">Sol</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Jasy</div>
+                        <div class="vocab-espanol">Luna</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Yvy</div>
+                        <div class="vocab-espanol">Tierra/Mundo</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Yvyty</div>
+                        <div class="vocab-espanol">Montaña</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Y</div>
+                        <div class="vocab-espanol">Agua</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Yvytu</div>
+                        <div class="vocab-espanol">Viento</div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frases Útiles -->
+    <section id="frases" class="frases-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Frases Útiles</h2>
+            
+            <div class="frases-list">
+                <div class="frase-card">
+                    <div class="frase-quechua">Mba'épa nde réra?</div>
+                    <div class="frase-espanol">¿Cómo te llamas?</div>
+                    <div class="frase-info">Literal: "¿Cuál es tu nombre?"</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Che réra ha'e...</div>
+                    <div class="frase-espanol">Mi nombre es...</div>
+                    <div class="frase-info">Usa esta frase para presentarte</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Moõguápa nde?</div>
+                    <div class="frase-espanol">¿De dónde eres?</div>
+                    <div class="frase-info">Para preguntar el origen de alguien</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Che ha'e...gui</div>
+                    <div class="frase-espanol">Soy de...</div>
+                    <div class="frase-info">Respuesta sobre tu origen</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Chepytyvõke, porã</div>
+                    <div class="frase-espanol">Ayúdame, por favor</div>
+                    <div class="frase-info">Frase útil para pedir ayuda</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Naikuaái</div>
+                    <div class="frase-espanol">No sé</div>
+                    <div class="frase-info">Para expresar desconocimiento</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Práctica -->
+    <section id="practica" class="practica-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            
+            <!-- Menú de Niveles de Práctica -->
+            <div class="menu-niveles" id="menuNiveles">
+                <h2 class="section-title">Niveles de Práctica</h2>
+                <p class="section-subtitle">Selecciona un nivel para comenzar a practicar</p>
+                
+                <div class="niveles-grid">
+                    <div class="nivel-card" data-nivel="1">
+                        <div class="nivel-numero">Nivel 1</div>
+                        <h3>Saludos Básicos</h3>
+                        <p>Aprende expresiones de cortesía y saludos cotidianos</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="2">
+                        <div class="nivel-numero">Nivel 2</div>
+                        <h3>Familia</h3>
+                        <p>Vocabulario sobre miembros de la familia</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="3">
+                        <div class="nivel-numero">Nivel 3</div>
+                        <h3>Números</h3>
+                        <p>Aprende a contar del 1 al 10 en Guaraní</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="4">
+                        <div class="nivel-numero">Nivel 4</div>
+                        <h3>Naturaleza</h3>
+                        <p>Palabras relacionadas con el mundo natural</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="5">
+                        <div class="nivel-numero">Nivel 5</div>
+                        <h3>Frases Útiles</h3>
+                        <p>Expresiones comunes para conversación diaria</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="6">
+                        <div class="nivel-numero">Nivel 6</div>
+                        <h3>Vocabulario Mixto</h3>
+                        <p>Combina todo lo aprendido hasta ahora</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                    
+                    <div class="nivel-card" data-nivel="7">
+                        <div class="nivel-numero">Nivel 7</div>
+                        <h3>Traducción Avanzada</h3>
+                        <p>Desafío final con frases completas</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contenedor de Ejercicios -->
+            <div class="contenedor-ejercicios" id="contenedorEjercicios" style="display: none;">
+                <!-- Barra de Progreso Superior -->
+                <div class="progreso-superior">
+                    <div class="nivel-actual-header">
+                        <span class="nivel-badge" id="nivelBadge">Nivel 1</span>
+                        <span class="nivel-titulo" id="nivelTitulo">Saludos Básicos</span>
+                    </div>
+                    <div class="progreso-bar-mini">
+                        <div class="progreso-fill-mini" id="progresoFillMini"></div>
+                    </div>
+                    <p class="progreso-texto-mini">
+                        Pregunta <span id="preguntaActual">1</span> de <span id="totalPreguntas">5</span>
+                    </p>
+                </div>
+
+            <!-- NIVEL 1: SALUDOS BÁSICOS -->
+            <!-- Ejercicio 1 -->
+            <div class="ejercicio-duolingo active" data-ejercicio="1" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Buenos días" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Mba'éichapa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Aguyje</button>
+                    <button class="opcion-duolingo" data-correcta="false">Jahecha jey</button>
+                    <button class="opcion-duolingo" data-correcta="false">Iporãiterei</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 2 -->
+            <div class="ejercicio-duolingo" data-ejercicio="2" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Qué significa "Aguyje"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Hola</button>
+                    <button class="opcion-duolingo" data-correcta="false">Adiós</button>
+                    <button class="opcion-duolingo" data-correcta="true">Gracias</button>
+                    <button class="opcion-duolingo" data-correcta="false">Por favor</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 3 -->
+            <div class="ejercicio-duolingo" data-ejercicio="3" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo se dice "¿Cómo estás?" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mba'éichapa</button>
+                    <button class="opcion-duolingo" data-correcta="true">Mba'éichapa reiko</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ndéve kuaái</button>
+                    <button class="opcion-duolingo" data-correcta="false">Naikuaái</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 4 -->
+            <div class="ejercicio-duolingo" data-ejercicio="4" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Qué significa "Jahecha jey"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Buenos días</button>
+                    <button class="opcion-duolingo" data-correcta="true">Hasta luego</button>
+                    <button class="opcion-duolingo" data-correcta="false">Muy bien</button>
+                    <button class="opcion-duolingo" data-correcta="false">De nada</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 5 -->
+            <div class="ejercicio-duolingo" data-ejercicio="5" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Muy bien" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Aguyje</button>
+                    <button class="opcion-duolingo" data-correcta="true">Iporãiterei</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mba'éichapa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Naikuaái</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 2: FAMILIA -->
+            <!-- Ejercicio 6 -->
+            <div class="ejercicio-duolingo" data-ejercicio="6" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Madre" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Túva</button>
+                    <button class="opcion-duolingo" data-correcta="true">Sy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kyvy'y</button>
+                    <button class="opcion-duolingo" data-correcta="false">Jarýi</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 7 -->
+            <div class="ejercicio-duolingo" data-ejercicio="7" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Qué significa "Túva"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Padre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Madre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Hermano</button>
+                    <button class="opcion-duolingo" data-correcta="false">Abuelo</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 8 -->
+            <div class="ejercicio-duolingo" data-ejercicio="8" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Hermano" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tamõi</button>
+                    <button class="opcion-duolingo" data-correcta="true">Kyvy'y</button>
+                    <button class="opcion-duolingo" data-correcta="false">Túva</button>
+                    <button class="opcion-duolingo" data-correcta="false">Sy</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 9 -->
+            <div class="ejercicio-duolingo" data-ejercicio="9" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Qué significa "Jarýi"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Hermana</button>
+                    <button class="opcion-duolingo" data-correcta="false">Madre</button>
+                    <button class="opcion-duolingo" data-correcta="true">Abuela</button>
+                    <button class="opcion-duolingo" data-correcta="false">Padre</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 10 -->
+            <div class="ejercicio-duolingo" data-ejercicio="10" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Abuelo" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Jarýi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Túva</button>
+                    <button class="opcion-duolingo" data-correcta="true">Tamõi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kypy'y</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 3: NÚMEROS -->
+            <!-- Ejercicio 11 -->
+            <div class="ejercicio-duolingo" data-ejercicio="11" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Peteĩ"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Uno (1)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Dos (2)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cuatro (4)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 12 -->
+            <div class="ejercicio-duolingo" data-ejercicio="12" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Tres" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mokõi</button>
+                    <button class="opcion-duolingo" data-correcta="true">Mbohapy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Irundy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Po</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 13 -->
+            <div class="ejercicio-duolingo" data-ejercicio="13" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Po"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cuatro (4)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Cinco (5)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Seis (6)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 14 -->
+            <div class="ejercicio-duolingo" data-ejercicio="14" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Diez" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Po</button>
+                    <button class="opcion-duolingo" data-correcta="false">Porundy</button>
+                    <button class="opcion-duolingo" data-correcta="true">Pa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Poteĩ</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 15 -->
+            <div class="ejercicio-duolingo" data-ejercicio="15" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Irundy"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Dos (2)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Cuatro (4)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cinco (5)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 4: NATURALEZA -->
+            <!-- Ejercicio 16 -->
+            <div class="ejercicio-duolingo" data-ejercicio="16" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Sol" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Kuarahy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Jasy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yvy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yvytu</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 17 -->
+            <div class="ejercicio-duolingo" data-ejercicio="17" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Qué significa "Jasy"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Sol</button>
+                    <button class="opcion-duolingo" data-correcta="true">Luna</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tierra</button>
+                    <button class="opcion-duolingo" data-correcta="false">Agua</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 18 -->
+            <div class="ejercicio-duolingo" data-ejercicio="18" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Agua" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Yvy</button>
+                    <button class="opcion-duolingo" data-correcta="true">Y</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yvytu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yvyty</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 19 -->
+            <div class="ejercicio-duolingo" data-ejercicio="19" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Qué significa "Yvytu"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tierra</button>
+                    <button class="opcion-duolingo" data-correcta="false">Montaña</button>
+                    <button class="opcion-duolingo" data-correcta="true">Viento</button>
+                    <button class="opcion-duolingo" data-correcta="false">Agua</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 20 -->
+            <div class="ejercicio-duolingo" data-ejercicio="20" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Montaña" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Yvy</button>
+                    <button class="opcion-duolingo" data-correcta="true">Yvyty</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yvytu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Y</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 5: FRASES ÚTILES -->
+            <!-- Ejercicio 21 -->
+            <div class="ejercicio-duolingo" data-ejercicio="21" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo se dice "¿Cómo te llamas?" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Mba'épa nde réra?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Moõguápa nde?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mba'éichapa reiko</button>
+                    <button class="opcion-duolingo" data-correcta="false">Naikuaái</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 22 -->
+            <div class="ejercicio-duolingo" data-ejercicio="22" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Qué significa "Moõguápa nde?"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">¿Cómo estás?</button>
+                    <button class="opcion-duolingo" data-correcta="true">¿De dónde eres?</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Cómo te llamas?</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Qué haces?</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 23 -->
+            <div class="ejercicio-duolingo" data-ejercicio="23" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo se dice "No sé" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Aguyje</button>
+                    <button class="opcion-duolingo" data-correcta="true">Naikuaái</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ndéve kuaái</button>
+                    <button class="opcion-duolingo" data-correcta="false">Iporãiterei</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 24 -->
+            <div class="ejercicio-duolingo" data-ejercicio="24" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Qué significa "Chepytyvõke, porã"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">De nada</button>
+                    <button class="opcion-duolingo" data-correcta="false">Muy bien</button>
+                    <button class="opcion-duolingo" data-correcta="true">Ayúdame, por favor</button>
+                    <button class="opcion-duolingo" data-correcta="false">No sé</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 25 -->
+            <div class="ejercicio-duolingo" data-ejercicio="25" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Mi nombre es..." en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Che ha'e...gui</button>
+                    <button class="opcion-duolingo" data-correcta="true">Che réra ha'e...</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mba'épa nde réra?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Moõguápa nde?</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 6: VOCABULARIO MIXTO -->
+            <!-- Ejercicio 26 -->
+            <div class="ejercicio-duolingo" data-ejercicio="26" data-nivel="6">
+                <h2 class="pregunta-titulo">Combina: ¿Qué significa "Sy"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Madre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Hermana</button>
+                    <button class="opcion-duolingo" data-correcta="false">Agua</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tres</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 27 -->
+            <div class="ejercicio-duolingo" data-ejercicio="27" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Qué palabra NO es un número?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mokõi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Po</button>
+                    <button class="opcion-duolingo" data-correcta="true">Jasy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Pa</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 28 -->
+            <div class="ejercicio-duolingo" data-ejercicio="28" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Cuál es un elemento de la naturaleza?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Túva</button>
+                    <button class="opcion-duolingo" data-correcta="true">Kuarahy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Peteĩ</button>
+                    <button class="opcion-duolingo" data-correcta="false">Aguyje</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 29 -->
+            <div class="ejercicio-duolingo" data-ejercicio="29" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Qué palabra es un saludo?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tamõi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mbohapy</button>
+                    <button class="opcion-duolingo" data-correcta="true">Mba'éichapa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yvy</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 30 -->
+            <div class="ejercicio-duolingo" data-ejercicio="30" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Cuál NO es un miembro de la familia?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Jarýi</button>
+                    <button class="opcion-duolingo" data-correcta="true">Yvytu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kyvy'y</button>
+                    <button class="opcion-duolingo" data-correcta="false">Sy</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 7: TRADUCCIÓN AVANZADA -->
+            <!-- Ejercicio 31 -->
+            <div class="ejercicio-duolingo" data-ejercicio="31" data-nivel="7">
+                <h2 class="pregunta-titulo">Traduce al español: "Che réra ha'e María"</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Mi nombre es María</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ella se llama María</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Te llamas María?</button>
+                    <button class="opcion-duolingo" data-correcta="false">María es mi madre</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 32 -->
+            <div class="ejercicio-duolingo" data-ejercicio="32" data-nivel="7">
+                <h2 class="pregunta-titulo">Traduce al español: "Che sy ha che túva"</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mi hermano y mi hermana</button>
+                    <button class="opcion-duolingo" data-correcta="true">Mi madre y mi padre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mi abuela y mi abuelo</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mis padres están bien</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 33 -->
+            <div class="ejercicio-duolingo" data-ejercicio="33" data-nivel="7">
+                <h2 class="pregunta-titulo">¿Cómo se dice "El sol y la luna" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Yvy ha yvytu</button>
+                    <button class="opcion-duolingo" data-correcta="true">Kuarahy ha jasy</button>
+                    <button class="opcion-duolingo" data-correcta="false">Y ha yvyty</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yvytu ha kuarahy</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 34 -->
+            <div class="ejercicio-duolingo" data-ejercicio="34" data-nivel="7">
+                <h2 class="pregunta-titulo">Traduce al español: "Peteĩ sy ha mokõi mitã"</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Una madre y dos niños</button>
+                    <button class="opcion-duolingo" data-correcta="false">Un padre y dos hijos</button>
+                    <button class="opcion-duolingo" data-correcta="false">Dos madres y un niño</button>
+                    <button class="opcion-duolingo" data-correcta="false">Una niña y dos madres</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 35 -->
+            <div class="ejercicio-duolingo" data-ejercicio="35" data-nivel="7">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Gracias, hasta luego" en Guaraní?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mba'éichapa, iporãiterei</button>
+                    <button class="opcion-duolingo" data-correcta="true">Aguyje, jahecha jey</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ndéve kuaái, naikuaái</button>
+                    <button class="opcion-duolingo" data-correcta="false">Iporãiterei, aguyje</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+                <!-- Botón de Navegación -->
+                <div class="navegacion-ejercicios">
+                    <button class="btn-siguiente" id="btnSiguiente" style="display: none;">
+                        Siguiente →
+                    </button>
+                </div>
+
+                <!-- Pantalla Final del Nivel -->
+                <div class="pantalla-final" id="pantallaFinal" style="display: none;">
+                    <div class="resultado-final">
+                        <h2>¡Nivel Completado! 🎉</h2>
+                        <div class="estadisticas">
+                            <div class="stat-item">
+                                <div class="stat-numero" id="statCorrectas">0</div>
+                                <div class="stat-label">Correctas</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-numero" id="statTotal">5</div>
+                                <div class="stat-label">Total</div>
+                            </div>
+                        </div>
+                        <p class="mensaje-final">¡Aguyje! (¡Gracias por aprender Guaraní!)</p>
+                        <div class="botones-final">
+                            <button class="btn-siguiente-nivel" id="btnSiguienteNivel" style="display: none;">Siguiente Nivel →</button>
+                            <button class="btn-reiniciar" id="btnReiniciar">Reintentar Nivel</button>
+                            <button class="btn-volver-niveles" id="btnVolverNiveles">Ver Todos los Niveles</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Plataforma Educativa de Idiomas Originarios de Bolivia</p>
+            <p>Ñe'ẽ Guaraní - Aprende Guaraní</p>
+        </div>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <button class="scroll-to-top" id="scrollToTop" title="Volver arriba">↑</button>
+
+    <script src="script.js"></script>
+    <script src="leccion-quechua.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,769 @@
+/* Estilos Generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Colores inspirados en la cultura boliviana - Modo Claro */
+    --color-primario: #D84315; /* Rojo terracota */
+    --color-secundario: #F57C00; /* Naranja cálido */
+    --color-acento: #FBC02D; /* Amarillo dorado */
+    --color-verde: #388E3C; /* Verde de la bandera */
+    --color-tierra: #6D4C41; /* Marrón tierra */
+    --color-fondo: #FFF8E1; /* Beige suave */
+    --color-texto: #3E2723;
+    --color-blanco: #FFFFFF;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Transiciones suaves para todos los elementos en modo oscuro */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navegación */
+.navbar {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--color-blanco);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--color-acento);
+}
+
+/* Menú hamburguesa para móvil */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-blanco);
+    transition: 0.3s;
+}
+
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Sección Hero (Inicio) */
+.hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-secundario) 50%, var(--color-acento) 100%);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 4rem 0;
+    /* TODO: Agregar imagen de fondo representativa de Bolivia (tejidos, paisajes andinos) */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23D84315" width="1200" height="600"/><path fill="%23F57C00" opacity="0.3" d="M0,300 Q300,100 600,250 T1200,300 L1200,600 L0,600 Z"/></svg>');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: var(--color-blanco);
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    line-height: 1.8;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.btn-primary {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-verde);
+    color: var(--color-blanco);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Sección de Idiomas */
+.idiomas-section {
+    padding: 4rem 0;
+    background-color: var(--color-blanco);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--color-tierra);
+    margin-bottom: 3rem;
+}
+
+.idiomas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.idioma-card {
+    background: linear-gradient(135deg, var(--color-fondo), var(--color-blanco));
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid var(--color-acento);
+}
+
+.idioma-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(216, 67, 21, 0.2);
+}
+
+.card-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: var(--color-primario);
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    margin: 0 auto 1rem;
+    background: linear-gradient(135deg, var(--color-acento), var(--color-secundario));
+    border-radius: 50%;
+    color: var(--color-blanco);
+}
+
+.idioma-card h3 {
+    font-size: 1.8rem;
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+}
+
+.idioma-card > p {
+    color: var(--color-tierra);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.idioma-detalles {
+    text-align: left;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+}
+
+.idioma-detalles h4 {
+    color: var(--color-secundario);
+    font-size: 1.1rem;
+    margin: 1rem 0 0.5rem 0;
+}
+
+.idioma-detalles h4:first-child {
+    margin-top: 0;
+}
+
+.idioma-detalles ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.idioma-detalles li {
+    padding: 0.4rem 0;
+    color: var(--color-texto);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.idioma-detalles li:before {
+    content: "• ";
+    color: var(--color-verde);
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+.frases {
+    margin-top: 0.5rem;
+}
+
+.frases p {
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    background-color: rgba(251, 192, 45, 0.2);
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+.frases strong {
+    color: var(--color-primario);
+}
+
+.info-adicional {
+    margin-top: 4rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, var(--color-fondo), var(--color-blanco));
+    border-radius: 15px;
+    border-left: 5px solid var(--color-verde);
+}
+
+.info-adicional h3 {
+    color: var(--color-primario);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.info-adicional p {
+    color: var(--color-tierra);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+    text-align: justify;
+}
+
+.btn-card {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-card:hover {
+    background-color: var(--color-primario);
+    transform: scale(1.05);
+}
+
+/* Sección Multimedia - Videos */
+.multimedia-section {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--color-fondo), var(--color-blanco));
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    margin-top: 2rem;
+}
+
+.video-item {
+    background-color: var(--color-blanco);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid var(--color-secundario);
+}
+
+.video-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(245, 124, 0, 0.3);
+}
+
+.video-item h3 {
+    font-size: 1.4rem;
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* Contenedor responsive para videos de YouTube */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* Aspect ratio 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.video-description {
+    color: var(--color-tierra);
+    text-align: center;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+
+/* Sección Nosotros */
+.nosotros-section {
+    padding: 4rem 0;
+    background-color: var(--color-blanco);
+}
+
+.nosotros-content {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.contacto {
+    background: linear-gradient(135deg, var(--color-fondo), var(--color-blanco));
+    padding: 2rem;
+    border-radius: 15px;
+    border-left: 5px solid var(--color-primario);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+.contacto h3 {
+    color: var(--color-primario);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.contacto > p {
+    color: var(--color-tierra);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Formulario de contacto */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-input, .form-textarea {
+    padding: 0.8rem;
+    border: 2px solid var(--color-acento);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.form-input:focus, .form-textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, var(--color-tierra), var(--color-texto));
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 4rem;
+}
+
+.footer p {
+    margin: 0.5rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 60px;
+        left: -100%;
+        flex-direction: column;
+        background-color: var(--color-primario);
+        width: 100%;
+        padding: 2rem 0;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .idiomas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nosotros-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .idiomas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Animaciones de entrada con Intersection Observer */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.idioma-card {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.3s ease;
+}
+
+.idioma-card.loaded {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+}
+
+/* Mensaje de éxito del formulario */
+.success-message {
+    background: linear-gradient(135deg, var(--color-verde), var(--color-acento));
+    color: var(--color-blanco);
+    padding: 1.2rem;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 15px rgba(56, 142, 60, 0.4);
+    animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Efecto hover mejorado para los botones */
+.btn-card, .btn-primary {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-card::before, .btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-card:hover::before, .btn-primary:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Animación de pulso para los iconos */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.card-icon, .media-icon {
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.idioma-card:hover .card-icon {
+    animation: pulse 1s ease-in-out infinite;
+}
+
+/* Efectos de entrada para las secciones */
+section {
+    opacity: 0;
+    animation: fadeInSection 1s ease forwards;
+}
+
+@keyframes fadeInSection {
+    to {
+        opacity: 1;
+    }
+}
+
+.hero {
+    animation-delay: 0s;
+}
+
+.idiomas-section {
+    animation-delay: 0.2s;
+}
+
+.multimedia-section {
+    animation-delay: 0.4s;
+}
+
+.nosotros-section {
+    animation-delay: 0.6s;
+}
+
+/* Mejoras de accesibilidad y UX */
+*:focus {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 2px;
+}
+
+.btn-card:active, .btn-primary:active {
+    transform: scale(0.95);
+}
+
+/* Indicador de scroll */
+.scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-primario), var(--color-secundario), var(--color-acento));
+    z-index: 9999;
+    transition: width 0.3s ease;
+}
+
+/* Estilos para inputs con error */
+.form-input.error, .form-textarea.error {
+    border-color: #d32f2f !important;
+    animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* Responsive para modal */
+@media (max-width: 768px) {
+    .modal-content {
+        padding: 1.5rem;
+        width: 95%;
+    }
+    
+    .modal-content h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Botón de volver arriba */
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    color: var(--color-blanco);
+    border: none;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(216, 67, 21, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(100px);
+    transition: all 0.4s ease;
+    z-index: 1500;
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+    background: linear-gradient(135deg, var(--color-secundario), var(--color-acento));
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(216, 67, 21, 0.6);
+}
+
+.scroll-to-top:active {
+    transform: translateY(-2px) scale(0.95);
+}
+
+/* Animación adicional para el botón */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.scroll-to-top.visible:hover {
+    animation: bounce 1s ease infinite;
+}
+
+/* Mejora del indicador de scroll */
+.scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: linear-gradient(90deg, var(--color-primario), var(--color-secundario), var(--color-acento));
+    z-index: 9999;
+    box-shadow: 0 2px 5px rgba(216, 67, 21, 0.3);
+}
+
+/* Transiciones suaves para el body */
+body {
+    transition: opacity 0.5s ease;
+}
+
+/* Mejoras responsive adicionales */
+@media (max-width: 480px) {
+    .scroll-to-top {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 1.7rem;
+    }
+}
+
+

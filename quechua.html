@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende Quechua con ejercicios interactivos. Alfabeto, vocabulario, frases útiles y práctica con feedback inmediato.">
+    <meta name="keywords" content="Quechua, aprender quechua, idioma quechua, Bolivia, runasimi">
+    <title>Aprende Quechua - Plataforma Educativa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="leccion.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Aprende Quechua</h1>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">← Volver al Inicio</a></li>
+                <li><a href="#" data-nav-seccion="alfabeto">Alfabeto</a></li>
+                <li><a href="#" data-nav-seccion="vocabulario">Vocabulario</a></li>
+                <li><a href="#" data-nav-seccion="frases">Frases</a></li>
+                <li><a href="#" data-nav-seccion="practica">Práctica</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero de Quechua -->
+    <section class="hero-leccion">
+        <div class="container">
+            <h1 class="hero-title">Rimay Quechuata</h1>
+            <p class="hero-subtitle">Aprende el idioma Quechua</p>
+            <p class="hero-description">
+                El Quechua es uno de los idiomas originarios más hablados de Bolivia y Sudamérica.
+                Elige una sección para comenzar tu aprendizaje.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menú de Secciones -->
+    <section class="menu-secciones">
+        <div class="container">
+            <h2 class="section-title">Elige una Lección</h2>
+            <div class="secciones-grid">
+                <div class="seccion-card" data-seccion="alfabeto">
+                    <div class="seccion-icon">📝</div>
+                    <h3>Alfabeto</h3>
+                    <p>Aprende las letras y pronunciación del Quechua</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="vocabulario">
+                    <div class="seccion-icon">📚</div>
+                    <h3>Vocabulario</h3>
+                    <p>Palabras esenciales en diferentes categorías</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="frases">
+                    <div class="seccion-icon">💬</div>
+                    <h3>Frases Útiles</h3>
+                    <p>Expresiones comunes para conversación</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+                <div class="seccion-card" data-seccion="practica">
+                    <div class="seccion-icon">✏️</div>
+                    <h3>Práctica</h3>
+                    <p>Ejercicios para probar tus conocimientos</p>
+                    <button class="btn-seccion">Comenzar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lección: Alfabeto y Pronunciación -->
+    <section id="alfabeto" class="leccion-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Alfabeto y Pronunciación</h2>
+            <p class="intro-text">
+                El Quechua utiliza el alfabeto latino adaptado. Aquí están algunas letras importantes:
+            </p>
+            
+            <div class="alfabeto-grid">
+                <div class="letra-card">
+                    <div class="letra">A</div>
+                    <p class="pronunciacion">Como en "casa"</p>
+                    <p class="ejemplo">Ama = No</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">I</div>
+                    <p class="pronunciacion">Vocal cerrada</p>
+                    <p class="ejemplo">Inti = Sol</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Ch</div>
+                    <p class="pronunciacion">Como en "chico"</p>
+                    <p class="ejemplo">Chaki = Pie</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">K</div>
+                    <p class="pronunciacion">Como "c" fuerte</p>
+                    <p class="ejemplo">Kusi = Alegría</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Q</div>
+                    <p class="pronunciacion">Sonido gutural</p>
+                    <p class="ejemplo">Qori = Oro</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">U</div>
+                    <p class="pronunciacion">Vocal cerrada</p>
+                    <p class="ejemplo">Urqu = Montaña</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">W</div>
+                    <p class="pronunciacion">Como "u" en "cuota"</p>
+                    <p class="ejemplo">Wasi = Casa</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">Y</div>
+                    <p class="pronunciacion">Como en "yo"</p>
+                    <p class="ejemplo">Yaku = Agua</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">S</div>
+                    <p class="pronunciacion">Sibilante suave</p>
+                    <p class="ejemplo">Sumaq = Hermoso</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">M</div>
+                    <p class="pronunciacion">Consonante nasal</p>
+                    <p class="ejemplo">Mama = Madre</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">N</div>
+                    <p class="pronunciacion">Consonante nasal</p>
+                    <p class="ejemplo">Ñawi = Ojo</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">P</div>
+                    <p class="pronunciacion">Oclusiva sorda</p>
+                    <p class="ejemplo">Pacha = Tierra/Mundo</p>
+                </div>
+                <div class="letra-card">
+                    <div class="letra">T</div>
+                    <p class="pronunciacion">Oclusiva sorda</p>
+                    <p class="ejemplo">Tawa = Cuatro</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vocabulario Básico -->
+    <section id="vocabulario" class="vocabulario-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Vocabulario Básico</h2>
+            
+            <div class="categoria-tabs">
+                <button class="tab-btn active" data-categoria="saludos">Saludos</button>
+                <button class="tab-btn" data-categoria="familia">Familia</button>
+                <button class="tab-btn" data-categoria="numeros">Números</button>
+                <button class="tab-btn" data-categoria="naturaleza">Naturaleza</button>
+            </div>
+
+            <!-- Saludos -->
+            <div class="vocabulario-content active" id="saludos">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Allinllachu</div>
+                        <div class="vocab-espanol">Buenos días</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Imaynallan</div>
+                        <div class="vocab-espanol">¿Cómo estás?</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Waliq</div>
+                        <div class="vocab-espanol">Bien</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Yusulpayki</div>
+                        <div class="vocab-espanol">Gracias</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Ama hina kaychu</div>
+                        <div class="vocab-espanol">De nada</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Tupananchiskama</div>
+                        <div class="vocab-espanol">Hasta luego</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Familia -->
+            <div class="vocabulario-content" id="familia">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Tayta</div>
+                        <div class="vocab-espanol">Padre</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Mama</div>
+                        <div class="vocab-espanol">Madre</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Wawqi</div>
+                        <div class="vocab-espanol">Hermano (de hombre)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Ñaña</div>
+                        <div class="vocab-espanol">Hermana (de mujer)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Hatun mama</div>
+                        <div class="vocab-espanol">Abuela</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Hatun tayta</div>
+                        <div class="vocab-espanol">Abuelo</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Números -->
+            <div class="vocabulario-content" id="numeros">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Huk</div>
+                        <div class="vocab-espanol">Uno (1)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Iskay</div>
+                        <div class="vocab-espanol">Dos (2)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Kimsa</div>
+                        <div class="vocab-espanol">Tres (3)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Tawa</div>
+                        <div class="vocab-espanol">Cuatro (4)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Pisqa</div>
+                        <div class="vocab-espanol">Cinco (5)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Soqta</div>
+                        <div class="vocab-espanol">Seis (6)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Qanchis</div>
+                        <div class="vocab-espanol">Siete (7)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Pusaq</div>
+                        <div class="vocab-espanol">Ocho (8)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Isqun</div>
+                        <div class="vocab-espanol">Nueve (9)</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Chunka</div>
+                        <div class="vocab-espanol">Diez (10)</div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Naturaleza -->
+            <div class="vocabulario-content" id="naturaleza">
+                <div class="vocab-grid">
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Inti</div>
+                        <div class="vocab-espanol">Sol</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Killa</div>
+                        <div class="vocab-espanol">Luna</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Pacha</div>
+                        <div class="vocab-espanol">Tierra/Mundo</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Urqu</div>
+                        <div class="vocab-espanol">Montaña</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Yaku</div>
+                        <div class="vocab-espanol">Agua</div>
+                        
+                    </div>
+                    <div class="vocab-card">
+                        <div class="vocab-quechua">Wayra</div>
+                        <div class="vocab-espanol">Viento</div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frases Útiles -->
+    <section id="frases" class="frases-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            <h2 class="section-title">Frases Útiles</h2>
+            
+            <div class="frases-list">
+                <div class="frase-card">
+                    <div class="frase-quechua">Imataq sutiyki?</div>
+                    <div class="frase-espanol">¿Cómo te llamas?</div>
+                    <div class="frase-info">Literal: "¿Qué es tu nombre?"</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Nuqaq sutiymi kan...</div>
+                    <div class="frase-espanol">Mi nombre es...</div>
+                    <div class="frase-info">Usa esta frase para presentarte</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Maymanta kanki?</div>
+                    <div class="frase-espanol">¿De dónde eres?</div>
+                    <div class="frase-info">Para preguntar el origen de alguien</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Nuqa...manta kani</div>
+                    <div class="frase-espanol">Soy de...</div>
+                    <div class="frase-info">Respuesta sobre tu origen</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Yanapaway, allichu?</div>
+                    <div class="frase-espanol">Ayúdame, por favor</div>
+                    <div class="frase-info">Frase útil para pedir ayuda</div>
+                </div>
+                <div class="frase-card">
+                    <div class="frase-quechua">Mana yachanikchu</div>
+                    <div class="frase-espanol">No sé</div>
+                    <div class="frase-info">Para expresar desconocimiento</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Práctica -->
+    <section id="practica" class="practica-section seccion-contenido" style="display: none;">
+        <div class="container">
+            <button class="btn-volver">← Volver al Menú</button>
+            
+            <!-- Menú de Niveles de Práctica -->
+            <div class="menu-niveles" id="menuNiveles">
+                <h2 class="section-title">Niveles de Práctica</h2>
+                <p class="section-subtitle">Selecciona un nivel para comenzar a practicar</p>
+                
+                <div class="niveles-grid">
+                    <div class="nivel-card" data-nivel="1">
+                        <div class="nivel-numero">Nivel 1</div>
+                        <h3>Saludos Básicos</h3>
+                        <p>Aprende expresiones de cortesía y saludos cotidianos</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+
+                    <div class="nivel-card" data-nivel="2">
+                        <div class="nivel-numero">Nivel 2</div>
+                        <h3>Familia</h3>
+                        <p>Practica vocabulario sobre miembros de la familia</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+
+                    <div class="nivel-card" data-nivel="3">
+                        <div class="nivel-numero">Nivel 3</div>
+                        <h3>Números</h3>
+                        <p>Domina los números del 1 al 10 en Quechua</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+
+                    <div class="nivel-card" data-nivel="4">
+                        <div class="nivel-numero">Nivel 4</div>
+                        <h3>Naturaleza</h3>
+                        <p>Explora vocabulario sobre elementos naturales</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+
+                    <div class="nivel-card" data-nivel="5">
+                        <div class="nivel-numero">Nivel 5</div>
+                        <h3>Frases Útiles</h3>
+                        <p>Construye oraciones completas para conversaciones</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+
+                    <div class="nivel-card" data-nivel="6">
+                        <div class="nivel-numero">Nivel 6</div>
+                        <h3>Vocabulario Mixto</h3>
+                        <p>Repaso general de todo lo aprendido</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+
+                    <div class="nivel-card" data-nivel="7">
+                        <div class="nivel-numero">Nivel 7</div>
+                        <h3>Traducción Avanzada</h3>
+                        <p>Desafío: traduce de Quechua a Español</p>
+                        <div class="nivel-info">5 ejercicios</div>
+                        <button class="btn-nivel">Comenzar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contenedor de Ejercicios -->
+            <div class="contenedor-ejercicios" id="contenedorEjercicios" style="display: none;">
+                <!-- Barra de Progreso Superior -->
+                <div class="progreso-superior">
+                    <div class="nivel-actual-header">
+                        <span class="nivel-badge" id="nivelBadge">Nivel 1</span>
+                        <span class="nivel-titulo" id="nivelTitulo">Saludos Básicos</span>
+                    </div>
+                    <div class="progreso-bar-mini">
+                        <div class="progreso-fill-mini" id="progresoFillMini"></div>
+                    </div>
+                    <p class="progreso-texto-mini">
+                        Pregunta <span id="preguntaActual">1</span> de <span id="totalPreguntas">5</span>
+                    </p>
+                </div>
+
+            <!-- NIVEL 1: SALUDOS BÁSICOS -->
+            <!-- Ejercicio 1 -->
+            <div class="ejercicio-duolingo active" data-ejercicio="1" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Buenos días" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Allinllachu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Imaynallan</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tupananchiskama</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yusulpayki</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 2 -->
+            <div class="ejercicio-duolingo" data-ejercicio="2" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Qué significa "Imaynallan"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Gracias</button>
+                    <button class="opcion-duolingo" data-correcta="true">¿Cómo estás?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Hasta luego</button>
+                    <button class="opcion-duolingo" data-correcta="false">De nada</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 3 -->
+            <div class="ejercicio-duolingo" data-ejercicio="3" data-nivel="1">
+                <h2 class="pregunta-titulo">Selecciona la traducción correcta de "Gracias":</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Waliq</button>
+                    <button class="opcion-duolingo" data-correcta="true">Yusulpayki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Allinllachu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tupananchiskama</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 4 -->
+            <div class="ejercicio-duolingo" data-ejercicio="4" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Cómo responderías "Bien" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Yusulpayki</button>
+                    <button class="opcion-duolingo" data-correcta="true">Waliq</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ama hina kaychu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Allinllachu</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 5 -->
+            <div class="ejercicio-duolingo" data-ejercicio="5" data-nivel="1">
+                <h2 class="pregunta-titulo">¿Qué significa "Tupananchiskama"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Buenos días</button>
+                    <button class="opcion-duolingo" data-correcta="false">Gracias</button>
+                    <button class="opcion-duolingo" data-correcta="true">Hasta luego</button>
+                    <button class="opcion-duolingo" data-correcta="false">De nada</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 2: FAMILIA -->
+            <!-- Ejercicio 6 -->
+            <div class="ejercicio-duolingo" data-ejercicio="6" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Madre" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tayta</button>
+                    <button class="opcion-duolingo" data-correcta="true">Mama</button>
+                    <button class="opcion-duolingo" data-correcta="false">Wawqi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ñaña</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 7 -->
+            <div class="ejercicio-duolingo" data-ejercicio="7" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Qué significa "Tayta"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Hermano</button>
+                    <button class="opcion-duolingo" data-correcta="true">Padre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Abuelo</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tío</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 8 -->
+            <div class="ejercicio-duolingo" data-ejercicio="8" data-nivel="2">
+                <h2 class="pregunta-titulo">Selecciona "Hermano (de hombre)":</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Wawqi</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ñaña</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tayta</button>
+                    <button class="opcion-duolingo" data-correcta="false">Pana</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 9 -->
+            <div class="ejercicio-duolingo" data-ejercicio="9" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Abuela" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mama</button>
+                    <button class="opcion-duolingo" data-correcta="true">Hatun mama</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ñaña</button>
+                    <button class="opcion-duolingo" data-correcta="false">Paya</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 10 -->
+            <div class="ejercicio-duolingo" data-ejercicio="10" data-nivel="2">
+                <h2 class="pregunta-titulo">¿Qué significa "Hatun tayta"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Padre</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tío grande</button>
+                    <button class="opcion-duolingo" data-correcta="true">Abuelo</button>
+                    <button class="opcion-duolingo" data-correcta="false">Hermano mayor</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 3: NÚMEROS -->
+            <!-- Ejercicio 11 -->
+            <div class="ejercicio-duolingo" data-ejercicio="11" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Huk"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Uno (1)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Dos (2)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cuatro (4)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 12 -->
+            <div class="ejercicio-duolingo" data-ejercicio="12" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Dos" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Huk</button>
+                    <button class="opcion-duolingo" data-correcta="true">Iskay</button>
+                    <button class="opcion-duolingo" data-correcta="false">Kimsa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tawa</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 13 -->
+            <div class="ejercicio-duolingo" data-ejercicio="13" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué número es "Kimsa"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Uno</button>
+                    <button class="opcion-duolingo" data-correcta="false">Dos</button>
+                    <button class="opcion-duolingo" data-correcta="true">Tres</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cuatro</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 14 -->
+            <div class="ejercicio-duolingo" data-ejercicio="14" data-nivel="3">
+                <h2 class="pregunta-titulo">Selecciona "Cinco" en Quechua:</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tawa</button>
+                    <button class="opcion-duolingo" data-correcta="true">Pisqa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Soqta</button>
+                    <button class="opcion-duolingo" data-correcta="false">Qanchis</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 15 -->
+            <div class="ejercicio-duolingo" data-ejercicio="15" data-nivel="3">
+                <h2 class="pregunta-titulo">¿Qué significa "Chunka"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Cinco (5)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ocho (8)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Diez (10)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Quince (15)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 4: NATURALEZA -->
+            <!-- Ejercicio 16 -->
+            <div class="ejercicio-duolingo" data-ejercicio="16" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Sol" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Quilla</button>
+                    <button class="opcion-duolingo" data-correcta="true">Inti</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ch'aska</button>
+                    <button class="opcion-duolingo" data-correcta="false">Pacha</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 17 -->
+            <div class="ejercicio-duolingo" data-ejercicio="17" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Qué significa "Quilla"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Sol</button>
+                    <button class="opcion-duolingo" data-correcta="true">Luna</button>
+                    <button class="opcion-duolingo" data-correcta="false">Estrella</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cielo</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 18 -->
+            <div class="ejercicio-duolingo" data-ejercicio="18" data-nivel="4">
+                <h2 class="pregunta-titulo">Selecciona "Montaña" en Quechua:</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mayu</button>
+                    <button class="opcion-duolingo" data-correcta="true">Urqu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yaku</button>
+                    <button class="opcion-duolingo" data-correcta="false">Wayra</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 19 -->
+            <div class="ejercicio-duolingo" data-ejercicio="19" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Agua" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mayu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Wayra</button>
+                    <button class="opcion-duolingo" data-correcta="true">Yaku</button>
+                    <button class="opcion-duolingo" data-correcta="false">Para</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 20 -->
+            <div class="ejercicio-duolingo" data-ejercicio="20" data-nivel="4">
+                <h2 class="pregunta-titulo">¿Qué significa "Wayra"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tierra</button>
+                    <button class="opcion-duolingo" data-correcta="false">Agua</button>
+                    <button class="opcion-duolingo" data-correcta="true">Viento</button>
+                    <button class="opcion-duolingo" data-correcta="false">Fuego</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 5: FRASES ÚTILES -->
+            <!-- Ejercicio 21 -->
+            <div class="ejercicio-duolingo" data-ejercicio="21" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo preguntas "¿Cómo te llamas?" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="true">Imataq sutiyki?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Maymanta kanki?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Imaynallan kanki?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Hayka watayki?</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 22 -->
+            <div class="ejercicio-duolingo" data-ejercicio="22" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Qué significa "Maymanta kanki"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">¿Cómo estás?</button>
+                    <button class="opcion-duolingo" data-correcta="true">¿De dónde eres?</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Cómo te llamas?</button>
+                    <button class="opcion-duolingo" data-correcta="false">¿Cuántos años tienes?</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 23 -->
+            <div class="ejercicio-duolingo" data-ejercicio="23" data-nivel="5">
+                <h2 class="pregunta-titulo">Selecciona "Ayúdame, por favor" en Quechua:</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Mana yachanikchu</button>
+                    <button class="opcion-duolingo" data-correcta="true">Yanapaway, allichu?</button>
+                    <button class="opcion-duolingo" data-correcta="false">Yusulpayki</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ama hina kaychu</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 24 -->
+            <div class="ejercicio-duolingo" data-ejercicio="24" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Qué significa "Mana yachanikchu"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">No quiero</button>
+                    <button class="opcion-duolingo" data-correcta="true">No sé</button>
+                    <button class="opcion-duolingo" data-correcta="false">No tengo</button>
+                    <button class="opcion-duolingo" data-correcta="false">No puedo</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 25 -->
+            <div class="ejercicio-duolingo" data-ejercicio="25" data-nivel="5">
+                <h2 class="pregunta-titulo">¿Cómo dices "Mi nombre es..." en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Nuqa kani...</button>
+                    <button class="opcion-duolingo" data-correcta="true">Nuqaq sutiymi kan...</button>
+                    <button class="opcion-duolingo" data-correcta="false">Sutiymi...</button>
+                    <button class="opcion-duolingo" data-correcta="false">Nuqa sutini...</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 6: VOCABULARIO MIXTO -->
+            <!-- Ejercicio 26 -->
+            <div class="ejercicio-duolingo" data-ejercicio="26" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Cuál de estas palabras significa "Tierra"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Inti</button>
+                    <button class="opcion-duolingo" data-correcta="true">Pacha</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mayu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Ch'aska</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 27 -->
+            <div class="ejercicio-duolingo" data-ejercicio="27" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Qué significa "Ch'aska"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Luna</button>
+                    <button class="opcion-duolingo" data-correcta="false">Sol</button>
+                    <button class="opcion-duolingo" data-correcta="true">Estrella</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cielo</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 28 -->
+            <div class="ejercicio-duolingo" data-ejercicio="28" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Río" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Yaku</button>
+                    <button class="opcion-duolingo" data-correcta="true">Mayu</button>
+                    <button class="opcion-duolingo" data-correcta="false">Para</button>
+                    <button class="opcion-duolingo" data-correcta="false">Qocha</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 29 -->
+            <div class="ejercicio-duolingo" data-ejercicio="29" data-nivel="6">
+                <h2 class="pregunta-titulo">¿Qué número es "Tawa"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Tres (3)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Cuatro (4)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cinco (5)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Seis (6)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 30 -->
+            <div class="ejercicio-duolingo" data-ejercicio="30" data-nivel="6">
+                <h2 class="pregunta-titulo">Selecciona "Hermana (de mujer)" en Quechua:</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Wawqi</button>
+                    <button class="opcion-duolingo" data-correcta="true">Ñaña</button>
+                    <button class="opcion-duolingo" data-correcta="false">Pana</button>
+                    <button class="opcion-duolingo" data-correcta="false">Mama</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- NIVEL 7: TRADUCCIÓN INVERSA (ESPAÑOL → QUECHUA) -->
+            <!-- Ejercicio 31 -->
+            <div class="ejercicio-duolingo" data-ejercicio="31" data-nivel="7">
+                <h2 class="pregunta-titulo">Traduce al español: "Ama hina kaychu"</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Muchas gracias</button>
+                    <button class="opcion-duolingo" data-correcta="true">De nada</button>
+                    <button class="opcion-duolingo" data-correcta="false">Por favor</button>
+                    <button class="opcion-duolingo" data-correcta="false">Disculpa</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 32 -->
+            <div class="ejercicio-duolingo" data-ejercicio="32" data-nivel="7">
+                <h2 class="pregunta-titulo">¿Qué significa "Nuqa...manta kani"?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Me llamo...</button>
+                    <button class="opcion-duolingo" data-correcta="true">Soy de...</button>
+                    <button class="opcion-duolingo" data-correcta="false">Tengo... años</button>
+                    <button class="opcion-duolingo" data-correcta="false">Vivo en...</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 33 -->
+            <div class="ejercicio-duolingo" data-ejercicio="33" data-nivel="7">
+                <h2 class="pregunta-titulo">¿Cuánto es "Soqta" en español?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Cuatro (4)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Cinco (5)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Seis (6)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Siete (7)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 34 -->
+            <div class="ejercicio-duolingo" data-ejercicio="34" data-nivel="7">
+                <h2 class="pregunta-titulo">¿Cómo se dice "Siete" en Quechua?</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Pisqa</button>
+                    <button class="opcion-duolingo" data-correcta="false">Soqta</button>
+                    <button class="opcion-duolingo" data-correcta="true">Qanchis</button>
+                    <button class="opcion-duolingo" data-correcta="false">Pusaq</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+            <!-- Ejercicio 35 -->
+            <div class="ejercicio-duolingo" data-ejercicio="35" data-nivel="7">
+                <h2 class="pregunta-titulo">Selecciona la traducción correcta de "Pusaq":</h2>
+                <div class="opciones-duolingo">
+                    <button class="opcion-duolingo" data-correcta="false">Seis (6)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Siete (7)</button>
+                    <button class="opcion-duolingo" data-correcta="true">Ocho (8)</button>
+                    <button class="opcion-duolingo" data-correcta="false">Nueve (9)</button>
+                </div>
+                <div class="feedback-duolingo"></div>
+            </div>
+
+                <!-- Botón de Navegación -->
+                <div class="navegacion-ejercicios">
+                    <button class="btn-siguiente" id="btnSiguiente" style="display: none;">
+                        Siguiente →
+                    </button>
+                </div>
+
+                <!-- Pantalla Final del Nivel -->
+                <div class="pantalla-final" id="pantallaFinal" style="display: none;">
+                    <div class="resultado-final">
+                        <h2>¡Nivel Completado! 🎉</h2>
+                        <div class="estadisticas">
+                            <div class="stat-item">
+                                <div class="stat-numero" id="statCorrectas">0</div>
+                                <div class="stat-label">Correctas</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-numero" id="statTotal">5</div>
+                                <div class="stat-label">Total</div>
+                            </div>
+                        </div>
+                        <p class="mensaje-final">¡Yusulpayki! (¡Gracias por aprender Quechua!)</p>
+                        <div class="botones-final">
+                            <button class="btn-siguiente-nivel" id="btnSiguienteNivel" style="display: none;">Siguiente Nivel →</button>
+                            <button class="btn-reiniciar" id="btnReiniciar">Reintentar Nivel</button>
+                            <button class="btn-volver-niveles" id="btnVolverNiveles">Ver Todos los Niveles</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Plataforma Educativa de Idiomas Originarios de Bolivia</p>
+            <p>Yachay Quechuata - Aprende Quechua</p>
+        </div>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <button class="scroll-to-top" id="scrollToTop" title="Volver arriba">↑</button>
+
+    <script src="script.js"></script>
+    <script src="leccion-quechua.js"></script>
+</body>
+</html>
+
